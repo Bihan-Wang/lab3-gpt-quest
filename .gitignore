@@ -1,0 +1,13 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略数据集文件 (Stage 2 会用到)
+data/*.txt
+data/*.csv
+
+# 忽略模型权重文件 (Stage 3 会用到)
+*.pt
+*.pth
+checkpoints/
+models/

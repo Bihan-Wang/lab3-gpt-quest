@@ -124,3 +124,4 @@ class CharacterGPT(nn.Module):
         
         # 4.  Logits 
         logits = self.lm_head(x) #  (B, T, vocab_size)
+        return logits
